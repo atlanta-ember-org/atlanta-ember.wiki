@@ -4,3 +4,8 @@ Uses Digital Ocean Droplet
   * discourse site is at /var/discourse
   * edit settings at /var/discourse/containers/app.yml
 
+If you change the app.yml file you may need to rebuild the app.
+```
+cd /var/discourse/
+./launcher rebuild app
+```
