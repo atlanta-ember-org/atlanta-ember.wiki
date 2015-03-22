@@ -9,3 +9,7 @@ If you change the app.yml file you may need to rebuild the app.
 cd /var/discourse/
 ./launcher rebuild app
 ```
+
+Some helpful resources
+  * https://github.com/discourse/discourse/blob/master/docs/INSTALL-digital-ocean.md
+  * https://meta.discourse.org/t/troubleshooting-email-on-a-new-discourse-install/16326
