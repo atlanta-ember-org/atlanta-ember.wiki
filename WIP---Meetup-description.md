@@ -42,18 +42,18 @@ In general, we are focused on the developer experience. Our focus is not about p
 We think the great thing about Ember is the way it thinks about problems and the community. As such, the content of our meetup is cross functional (i.e., not framework or technology specific); general issues impact developers of all skill levels.
 
 # Who?
-all skill levels
-friendly folks
-no assholes
+* all skill levels
+* friendly folks
+* no assholes
 
 # Topics:
-breaking in as a developer
-hiring
-start up life
-product/project management (from a developer perspective)
+* breaking in as a developer
+* hiring
+* start up life
+* product/project management (from a developer perspective)
 
 # How?
-create a list of topics
-we'll vote as a group
-discussion based
-networking opportunities (not recruiting)
+* create a list of topics
+* we'll vote as a group
+* discussion based
+* networking opportunities (not recruiting)
