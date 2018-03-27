@@ -31,28 +31,28 @@ Broad Strokes
 ------
 Description
 
-What?
+# What?
 Ember.js is javascript framework, but it is also a community dedicated to respect, openness, and inclusivity.
 
-Why?
+# Why?
 The goal of the Atlanta Ember meetup is to create space for developers to come together and discuss topics that matter to them.
 
 In general, we are focused on the developer experience. Our focus is not about providing Ember content.
 
 We think the great thing about Ember is the way it thinks about problems and the community. As such, the content of our meetup is cross functional (i.e., not framework or technology specific); general issues impact developers of all skill levels.
 
-Who?
+# Who?
 all skill levels
 friendly folks
 no assholes
 
-Topics:
+# Topics:
 breaking in as a developer
 hiring
 start up life
 product/project management (from a developer perspective)
 
-How?
+# How?
 create a list of topics
 we'll vote as a group
 discussion based
