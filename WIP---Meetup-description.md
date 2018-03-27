@@ -6,6 +6,7 @@
 * respect
 * inclusive
 * presume good intent
+* growth
 
 ### format
 * create a list of topics
