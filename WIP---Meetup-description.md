@@ -1,29 +1,29 @@
-Broad Strokes
+# Broad Strokes
 
-# principles
+### principles
 * community
 * openness
 * respect
 * inclusive
 
-# format
+### format
 * create a list of topics
 * we'll vote as a group
 * discussion based
 * networking opportunities (not recruiting)
 
-# topics (meta)
+### topics (meta)
 * talking shop
 * focused on the developer experience
 * cross functional (not framework or technology specific)
 
-# topics
+### topics
 * breaking in as a developer
 * hiring
 * start up life
 * product/project management (from a developer perspective)
 
-# who
+### who
 * all skill levels
 * friendly folks
 * no assholes
