@@ -5,6 +5,7 @@
 * openness
 * respect
 * inclusive
+* presume good intent
 
 ### format
 * create a list of topics
