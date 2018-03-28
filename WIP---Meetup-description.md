@@ -1,5 +1,9 @@
 # Broad Strokes
 
+### What is our intention
+If we are putting more effort into this, what is the reason? What are we wanting to do?
+* Positively influence the Dev community
+
 ### principles
 * community
 * openness
