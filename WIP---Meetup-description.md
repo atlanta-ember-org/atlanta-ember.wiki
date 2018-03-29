@@ -3,6 +3,7 @@
 ### What is our intention
 If we are putting more effort into this, what is the reason? What are we wanting to do?
 * Positively influence the Dev community
+
 Maybe the more poignant question is what are we not trying to do?
 * Grow a huge meetup
 * Train a bunch of new devs (we are not a code school)
